@@ -16,8 +16,8 @@
     "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/starlight": "^0.43.2",
     "@iconify-json/mdi": "^1.2.0",
-    "@iconify-json/simple-icons": "^1.2.104",
-    "astro": "^7.4.13",
+    "@iconify-json/simple-icons": "^1.2.105",
+    "astro": "^7.4.14",
     "starlight-base-path": "^0.2.1",
     "unplugin-icons": "^24.0.0"
   },
